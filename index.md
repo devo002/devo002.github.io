@@ -84,6 +84,15 @@ author_profile: true   # hide the big name card on the left # grid-template-colu
     </div>
   </div>
 
+  <div class="demo-card accent-purple">
+    <span class="demo-tag">Agentic AI</span>
+    <h4>Smart-knowledge-assistant</h4>
+    <p>A permission-aware company knowledge assistant that searches internal documents, answers with citations, and surfaces knowledge gaps and subject-matter experts.</p>
+    <div class="demo-btn-row">
+      <a class="demo-btn demo-btn-secondary" href="https://github.com/devo002/Smart-knowledge-assistant" target="_blank">Code</a>
+    </div>
+  </div>
+
   <div class="demo-card accent-cyan">
     <span class="demo-tag">RAG</span>
     <h4>RAG Doc Chat</h4>
@@ -101,6 +110,15 @@ author_profile: true   # hide the big name card on the left # grid-template-colu
     <div class="demo-btn-row">
       <a class="demo-btn demo-btn-primary" href="https://raw.githubusercontent.com/devo002/devo002.github.io/master/assets/objectdetect.gif" target="_blank">▶ Open demo</a>
       <a class="demo-btn demo-btn-secondary" href="https://github.com/devo002/Semi-supervised-Learning-for-Visual-Coil-winding-defect-detection" target="_blank">Code</a>
+    </div>
+  </div>
+
+  <div class="demo-card accent-purple">
+    <span class="demo-tag">Computer Vision</span>
+    <h4>Object-detection-pipeline</h4>
+    <p>A Python pipeline for evaluating object detection models, testing robustness to image degradations, and comparing results.</p>
+    <div class="demo-btn-row">
+      <a class="demo-btn demo-btn-secondary" href="https://github.com/devo002/Object_detection_pipeline" target="_blank">Code</a>
     </div>
   </div>
 
@@ -281,23 +299,6 @@ author_profile: true   # hide the big name card on the left # grid-template-colu
         <span class="research-tag">CUDA</span>
       </div>
       <a class="research-link" href="https://github.com/devo002/Handwriting_generation" target="_blank">View Code →</a>
-    </div>
-  </div>
-
-  <div class="research-item">
-    <div class="research-date">Apr 2025 — Sep 2025</div>
-    <div class="research-card">
-      <h4>Computer Vision Project</h4>
-      <p class="research-org">Pattern Recognition Lab, FAU</p>
-      <ul>
-        <li>Built selective search object detection end-to-end and a video face recognition system combining MTCNN, FaceNet embeddings, and from-scratch k-NN / k-means.</li>
-      </ul>
-      <div class="research-tags">
-        <span class="research-tag">Python</span>
-        <span class="research-tag">OpenCV</span>
-        <span class="research-tag">ResNet-50</span>
-        <span class="research-tag">Scikit-learn</span>
-      </div>
     </div>
   </div>
 
